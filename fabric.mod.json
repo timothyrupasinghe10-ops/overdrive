@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "overdrive",
+  "version": "0.1.0",
+  "name": "Overdrive",
+  "environment": "client",
+  "entrypoints": { "client": ["overdrive.Overdrive"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21" }
+}
