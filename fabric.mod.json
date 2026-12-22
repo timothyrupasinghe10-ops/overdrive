@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
   "id": "overdrive",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "name": "Overdrive",
   "environment": "client",
   "entrypoints": { "client": ["overdrive.Overdrive"] },
-  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21" }
+  "mixins": ["overdrive.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
 }
